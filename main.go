@@ -14,6 +14,10 @@ func UnusedExportedFunction() string {
 	return "this is never called anywhere"
 }
 
+func UnusedExportedFunction2() string {
+	return "this is never called anywhere 2"
+}
+
 func AnotherUnusedFunction(x int) int {
 	return x * 2
 }
